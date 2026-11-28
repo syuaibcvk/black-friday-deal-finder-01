@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sale Signal — Black Friday deals, honestly checked</title>
+<meta name="description" content="Black Friday and Cyber Monday deals checked against what each product usually costs, with a verdict on every price.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Black Friday &middot; Cyber Monday 2026</p>
+  <h1>Sale Signal</h1>
+  <p class="tagline">Real deals, checked against what each product usually costs — not just the list price the store wants you to see.</p>
+  <p class="stats">36 deals &middot; 4 stores &middot; every price read Nov 28, 2026, 08:51 UTC from a named source</p>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <label class="search-box">Search deals
+    <input id="search" type="search" placeholder="Try: AirPods, Dyson, air fryer" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="category"></select>
+  </label>
+  <label>Store
+    <select id="store"></select>
+  </label>
+  <label>Minimum discount
+    <select id="min-discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </label>
+  <label>Sort by
+    <select id="sort">
+      <option value="score">Best deal score</option>
+      <option value="discount">Biggest discount</option>
+      <option value="savings">Biggest saving ($)</option>
+      <option value="price">Lowest price</option>
+    </select>
+  </label>
+  <button id="clear" type="button">Clear filters</button>
+</section>
+
+<p id="summary" class="summary" role="status"></p>
+<div id="compare"></div>
+<main id="grid" class="grid"></main>
+
+<section class="how">
+  <h2>How we call a deal</h2>
+  <div class="how-grid">
+    <div><h3 class="verdict-true">True low</h3><p>The lowest price we have seen for this product, or the floor it returns to only on Black Friday.</p></div>
+    <div><h3 class="verdict-strong">Strong price</h3><p>Well under what the product usually sells for — measured against its 90-day average where a source tracks one.</p></div>
+    <div><h3 class="verdict-fair">Fair cut</h3><p>A genuine discount, but in line with normal holiday pricing. Worth it if you already wanted the product.</p></div>
+    <div><h3 class="verdict-routine">Routine sale</h3><p>A small or inflated markdown. The evidence line on the card says why we are not excited.</p></div>
+  </div>
+  <p class="how-note">Every card names its source and the time its price was read. Prices move during Black Friday weekend — the store link always shows the live price before you buy.</p>
+</section>
+
+<footer>
+  <p>Sale Signal — built for shoppers who read the fine print. Prices checked Nov 28, 2026; sales end Sat Nov 28 (Best Buy), Sun Nov 29 (Walmart, Target) and Mon Nov 30 (Amazon).</p>
+</footer>
+</body>
+</html>
